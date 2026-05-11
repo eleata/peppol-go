@@ -1,3 +1,3 @@
-module github.com/eleata/peppol-go
+module github.com/hernaninverso/peppol-go
 
 go 1.22
